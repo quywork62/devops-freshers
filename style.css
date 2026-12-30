@@ -93,3 +93,15 @@ article:focus{outline:none}.brand{font-size:15px}.brand::first-letter{font-size:
 .lab-entry:not([data-source=terminal]) .lab-line{border-left:3px solid var(--lab-amber)}
 .lab-map{flex-wrap:wrap}
 .lab-map button{min-width:26px}
+
+/* Trạng thái hoàn thành */
+:root{--complete:#69ef9e;--complete-bg:#123923}
+body.light{--complete:#096335;--complete-bg:#dcfce7}
+.completion-mark{font:800 15px/1 var(--sans);color:var(--complete)}
+.chapter-links a span:has(.completion-mark),.lesson-list b:has(.completion-mark){white-space:nowrap;min-width:max-content}
+.done[aria-pressed=true],.filter-lab[aria-pressed=true],.lab-map button[aria-pressed=true]{
+  background:var(--complete-bg);border-color:var(--complete);color:var(--complete);font-weight:700
+}
+.lab-step.is-done>summary b,.quiz-feedback.correct{color:var(--complete)}
+.lab-actions input{accent-color:var(--complete)}
+.progress i{background:var(--complete)}
