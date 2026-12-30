@@ -41,3 +41,44 @@ Ngày đối chiếu: 05/11/2026. Ghi chú dựa trên phụ đề tự động 
 | 33 | Monitoring là gì? Tại sao cần monitoring? | [YouTube](https://www.youtube.com/watch?v=oVp_uX6IrLg) | vi · tự động |
 | 34 | Cài đặt và thiết lập Zabbix chuyên nghiệp từng bước | [YouTube](https://www.youtube.com/watch?v=9GzK6rZE25E) | vi · tự động |
 | 35 | Sử dụng Item và Trigger trong Zabbix | [YouTube](https://www.youtube.com/watch?v=chGRy6AzFp4) | en-US · tự động |
+
+## Đối chiếu hình ảnh bài 9
+
+Đoạn 00:00–05:00, 1 khung hình/giây, Apple Vision và phụ đề vi tự động. Đã xem lại 14 lượt lệnh, giữ các lần kiểm tra lặp ở bước khác nhau. Đã sửa khoảng trắng sau unzip ở 03:13 và chữ l thường ở 04:36 theo ảnh. Bỏ dòng đang gõ ở 04:33.
+
+Đã đối chiếu 64 lượt còn lại tại các mốc tương ứng trên video [Triển khai các dự án Frontend](https://www.youtube.com/watch?v=uqNfJj6msjA). Trong tổng số 78 lượt, bài trình bày 74 lượt lệnh terminal. Bỏ thao tác tải và chạy script cài đặt với quyền quản trị, cài gói Node đi kèm và mở /etc/passwd. Dòng npm tại 22:24 được đưa về ExecStart trong cấu hình. USER và HOST thay cho tài khoản và địa chỉ máy lab. Các mốc liên kết theo giây, có thể bắt đầu khi lệnh đang được nhập.
+
+Bảy đoạn cấu hình được đối chiếu tại 09:03, 09:12, 14:13, 16:34, 17:52, 18:45 và 22:24. Các đoạn trích giữ phần liên quan đến lab, có điều chỉnh thụt dòng. Video hiển thị lỗi HTTP 500 lúc 16:58, trang hoạt động qua cổng 8081 lúc 18:32 rồi qua cổng 80 lúc 19:25. Lỗi 403 là tình huống tự luyện bổ sung. Phiên bản Node trong bản ghi chỉ dùng để giải thích lỗi. Các mục tự kiểm tra và xử lý lỗi là hướng dẫn biên soạn, chưa chạy triển khai độc lập.
+
+## Các bài thực hành bổ sung
+
+Dữ liệu từ commands.json cục bộ, đối chiếu ID video và mốc thời gian. Chưa kiểm tra lại thủ công toàn bộ khung hình như bài 9. Số dòng gồm lệnh terminal, nội dung trình soạn thảo và log CI. Đã lược bỏ một số dòng thiếu ngữ cảnh, thay thông tin riêng bằng ký hiệu minh họa. Hướng dẫn và tiêu chí kiểm tra do nhóm biên soạn. Chưa chạy triển khai.
+
+| Bài | Dòng nguồn | Dòng hiển thị | Cần đối chiếu OCR |
+|---|---:|---:|---:|
+| 3 | 5 | 5 | 5 |
+| 3.1 | 7 | 6 | 6 |
+| 4 | 57 | 53 | 48 |
+| 5 | 6 | 6 | 3 |
+| 6 | 21 | 19 | 18 |
+| 7 | 35 | 30 | 24 |
+| 10 | 65 | 54 | 46 |
+| 12 | 12 | 11 | 9 |
+| 13 | 22 | 21 | 21 |
+| 16 | 56 | 32 | 17 |
+| 17 | 10 | 8 | 8 |
+| 19 | 54 | 50 | 38 |
+| 21 | 37 | 31 | 25 |
+| 22 | 6 | 6 | 6 |
+| 23 | 39 | 32 | 26 |
+| 24 | 39 | 39 | 22 |
+| 25 | 47 | 47 | 42 |
+| 26 | 26 | 24 | 22 |
+| 28 | 35 | 29 | 0 |
+| 29 | 35 | 34 | 0 |
+| 30 | 16 | 13 | 0 |
+| 31 | 35 | 31 | 0 |
+| 32 | 4 | 4 | 3 |
+| 34 | 50 | 45 | 0 |
+
+Bài 2, 14 và 35 dùng các mốc thao tác trong ghi chú video đã có. Bài 20 chỉ trích ví dụ trên slide tại 03:46.

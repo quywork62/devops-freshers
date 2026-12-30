@@ -49,3 +49,11 @@ git push origin main
 ```
 
 Giữ Settings → Pages → main → / (root). Chỉ thêm file website, tránh thêm .git của thư mục con hay tài nguyên lab. Không thay cấu hình tài khoản Git, remote, credential, history hoặc push tự động trong lần cập nhật source này.
+
+## Lab theo video
+
+Mở `index.html`, chọn **Chỉ hiện bài thực hành** hoặc tìm một lệnh trong mục lục. Có 25 bài chứa lệnh hoặc đoạn mã và 3 bài thao tác giao diện (2, 14, 35). Bài 20 có một ví dụ trên slide. Các bài còn lại giữ ghi chú và phần tự luyện riêng.
+
+Mỗi bước có mốc video, hướng dẫn, tiêu chí kiểm tra và gợi ý xử lý lỗi. Tiến độ từng bước được lưu trong trình duyệt, độc lập với nút hoàn thành bài. Tài liệu không tự chạy lệnh. Hãy thay các giá trị minh họa bằng thông tin máy lab. Lệnh có nhãn “Cần đối chiếu” phải được xem lại trong video. Log CI và nội dung trình soạn thảo chỉ dùng để đọc.
+
+Bài 9 cần chuẩn bị riêng todolist.zip và vision.zip. Gói website không kèm mã nguồn các dự án demo, tài khoản hay máy chủ. Xem VIDEO_SOURCES.md để biết phạm vi đối chiếu.
